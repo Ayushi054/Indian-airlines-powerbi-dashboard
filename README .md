@@ -25,9 +25,9 @@ The tables are related on `Airline_Code`. The data covers 380 routes and 20 dest
 ## Dashboard preview
 
 **Page 1: Overview**
-(image.png)
+<img width="1300" height="735" alt="image" src="https://github.com/user-attachments/assets/cbcb82bd-592e-4f6a-8cf6-14941210c7e5" />
 **Page 2: Operations**
-(image-1.png)
+<img width="1302" height="735" alt="image" src="https://github.com/user-attachments/assets/a091655c-9531-4192-b6a2-06c63ac7f880" />
 
 ## Features
 
@@ -36,19 +36,6 @@ The tables are related on `Airline_Code`. The data covers 380 routes and 20 dest
 - Operations: on-time %, departure delay, cancellation rate, load factor, revenue, profit margin, average fare and complaints per 1,000 passengers
 - Monthly delay trend and top 10 routes by estimated profit
 - Custom background template
-
-## Sample DAX measures
-
-```dax
-Ops OnTime Pct =
-CALCULATE(AVERAGE(Flight_Data[On_Time_Flag]), Flight_Data[Cancelled_Flag] = 0) * 100
-
-Ops Avg Delay =
-CALCULATE(AVERAGE(Flight_Data[Departure_Delay_Min]), Flight_Data[Cancelled_Flag] = 0)
-
-Ops Profit Cr =
-DIVIDE(SUM(Flight_Data[Estimated_Profit_INR]), 10000000)
-```
 
 ## Overall metrics
 
